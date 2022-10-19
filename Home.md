@@ -29,8 +29,13 @@
 
 > 2. Getting hit
 
-> 3. Falling
+> 3. Attacking {
+_* 1. Staff_Meele_
+_* 2. Sword_
+_* 3. Axe_
+_* 4. Staff_Ranged_
+_* 5. Bow_
+}
+> 4. Falling
 
-> 4. Blocking 
-
-> 5. Dodging 
+> 5. Blocking 
