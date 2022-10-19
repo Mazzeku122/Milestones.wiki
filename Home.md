@@ -19,6 +19,18 @@
 
 
 # `Enemies;`
-> Orc
+> 1. Goblin
 
-> Goblin
+> 2. Orc
+
+# `Animations;`
+## _Player Character_
+> 1. Death
+
+> 2. Getting hit
+
+> 3. Falling
+
+> 4. Blocking 
+
+> 5. Dodging 
